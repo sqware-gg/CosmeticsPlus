@@ -1,0 +1,120 @@
+# CosmeticsPlus - trails, footsteps, and comet cosmetics
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  frost_footprints:
+    enabled: true
+    display-name: "&#bde0feFrost Footprints"
+    description: "Snowflakes crackle at your footsteps."
+    icon: SNOWBALL
+    type: step-burst
+    particle: SNOWFLAKE
+    amount: 2
+    spread: 0.05
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.frost_footprints"
+
+  bubble_pop_trail:
+    enabled: true
+    display-name: "&#80edffBubble Pop Trail"
+    description: "Bubbles pop behind you like a shoreline."
+    icon: WATER_BUCKET
+    type: trail
+    particle: BUBBLE_POP
+    amount: 2
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.bubble_pop_trail"
+
+  soul_comet:
+    enabled: true
+    display-name: "&#72ddf7Soul Comet"
+    description: "A blue soul comet circles with a fading tail."
+    icon: SOUL_CAMPFIRE
+    type: comet
+    particle: SOUL
+    amount: 1
+    spread: 0.01
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.soul_comet"
+
+  obsidian_tears:
+    enabled: true
+    display-name: "&#9d4eddObsidian Tears"
+    description: "Obsidian tears drift behind your path."
+    icon: CRYING_OBSIDIAN
+    type: trail
+    particle: DRIPPING_OBSIDIAN_TEAR
+    amount: 1
+    spread: 0.04
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.obsidian_tears"
+
+  scrape_sparks:
+    enabled: true
+    display-name: "&#e76f51Scrape Sparks"
+    description: "Scrape sparks snap at your heels."
+    icon: COPPER_INGOT
+    type: step-burst
+    particle: SCRAPE
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.scrape_sparks"
+
+  slime_bounce:
+    enabled: true
+    display-name: "&#80ed99Slime Bounce"
+    description: "Slime flecks bounce at each step."
+    icon: SLIME_BALL
+    type: step-burst
+    particle: ITEM_SLIME
+    amount: 2
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.slime_bounce"
+
+  egg_crackle:
+    enabled: true
+    display-name: "&#fefae0Egg Crackle"
+    description: "Tiny egg cracks pop beneath your boots."
+    icon: EGG
+    type: step-burst
+    particle: EGG_CRACK
+    amount: 2
+    spread: 0.04
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.egg_crackle"
+
+  cobweb_trace:
+    enabled: true
+    display-name: "&#dee2e6Cobweb Trace"
+    description: "Wispy cobweb strands trail behind you."
+    icon: COBWEB
+    type: trail
+    particle: ITEM_COBWEB
+    amount: 1
+    spread: 0.04
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.cobweb_trace"
+
+  dust_plume_trail:
+    enabled: true
+    display-name: "&#c2b280Dust Plume Trail"
+    description: "A dusty plume marks every stride."
+    icon: BRUSH
+    type: trail
+    particle: DUST_PLUME
+    amount: 1
+    spread: 0.06
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.dust_plume_trail"

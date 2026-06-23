@@ -1,0 +1,30 @@
+# CosmeticsPlus - starter cosmetics
+# Free/default-unlocked cosmetics are kept here.
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  spark_trail:
+    enabled: true
+    display-name: "&#ffd166Spark Trail"
+    description: "Golden sparks trail behind your steps."
+    icon: GLOWSTONE_DUST
+    type: trail
+    particle: ELECTRIC_SPARK
+    amount: 2
+    spread: 0.12
+    speed: 0.02
+    default-unlocked: true
+    permission: "cosmeticsplus.cosmetic.spark_trail"
+
+  confetti_steps:
+    enabled: true
+    display-name: "&#ffdd57Confetti Steps"
+    description: "Firework flecks pop from each step."
+    icon: FIREWORK_ROCKET
+    type: step-burst
+    particle: FIREWORK
+    amount: 1
+    spread: 0.05
+    speed: 0.02
+    default-unlocked: true
+    permission: "cosmeticsplus.cosmetic.confetti_steps"

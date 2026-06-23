@@ -1,0 +1,423 @@
+# CosmeticsPlus - aura, orbit, spiral, storm, and nova cosmetics
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  ender_orbit:
+    enabled: true
+    display-name: "&#b088ffEnder Orbit"
+    description: "End particles orbit around you."
+    icon: ENDER_PEARL
+    type: orbit
+    particle: PORTAL
+    amount: 3
+    spread: 0.04
+    speed: 0.04
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.ender_orbit"
+
+  blossom_aura:
+    enabled: true
+    display-name: "&#ff8fabBlossom Aura"
+    description: "Soft particles bloom around your body."
+    icon: PINK_PETALS
+    type: aura
+    particle: HAPPY_VILLAGER
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.blossom_aura"
+
+  firefly_swarm:
+    enabled: true
+    display-name: "&#d6ff6bFirefly Swarm"
+    description: "Tiny lights flutter around you."
+    icon: GLOW_BERRIES
+    type: butterflies
+    particle: FIREFLY
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.firefly_swarm"
+
+  copper_sparks:
+    enabled: true
+    display-name: "&#f6a15fCopper Sparks"
+    description: "Oxidized flame sparks rise from your feet."
+    icon: COPPER_INGOT
+    type: fountain
+    particle: COPPER_FIRE_FLAME
+    amount: 1
+    spread: 0.01
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.copper_sparks"
+
+  nautilus_current:
+    enabled: true
+    display-name: "&#4cc9f0Nautilus Current"
+    description: "A magical ocean current coils upward."
+    icon: NAUTILUS_SHELL
+    type: spiral
+    particle: NAUTILUS
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.nautilus_current"
+
+  dolphin_splash:
+    enabled: true
+    display-name: "&#48cae4Dolphin Splash"
+    description: "Playful splashes arc around your body."
+    icon: PRISMARINE_CRYSTALS
+    type: aura
+    particle: DOLPHIN
+    amount: 1
+    spread: 0.04
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.dolphin_splash"
+
+  cherry_breeze:
+    enabled: true
+    display-name: "&#ffafccCherry Breeze"
+    description: "Cherry leaves flutter like tiny butterflies."
+    icon: CHERRY_LEAVES
+    type: butterflies
+    particle: CHERRY_LEAVES
+    amount: 1
+    spread: 0.03
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.cherry_breeze"
+
+  pale_leaf_waltz:
+    enabled: true
+    display-name: "&#e9ecefPale Leaf Waltz"
+    description: "Pale leaves drift in a quiet orbit."
+    icon: OAK_LEAVES
+    type: orbit
+    particle: PALE_OAK_LEAVES
+    amount: 1
+    spread: 0.03
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.pale_leaf_waltz"
+
+  warden_pulse:
+    enabled: true
+    display-name: "&#3a86ffWarden Pulse"
+    description: "A sonic pulse expands from your chest."
+    icon: SCULK_SENSOR
+    type: nova
+    particle: SONIC_BOOM
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.warden_pulse"
+
+  void_reverse_orbit:
+    enabled: true
+    display-name: "&#7b2cbfVoid Reverse Orbit"
+    description: "Reverse portal sparks orbit in eerie loops."
+    icon: CRYING_OBSIDIAN
+    type: orbit
+    particle: REVERSE_PORTAL
+    amount: 2
+    spread: 0.04
+    speed: 0.02
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.void_reverse_orbit"
+
+  totem_blessing:
+    enabled: true
+    display-name: "&#ffe66dTotem Blessing"
+    description: "Totem particles climb in a protective helix."
+    icon: TOTEM_OF_UNDYING
+    type: double-helix
+    particle: TOTEM_OF_UNDYING
+    amount: 1
+    spread: 0.03
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.totem_blessing"
+
+  heart_bloom:
+    enabled: true
+    display-name: "&#ff5d8fHeart Bloom"
+    description: "Hearts bloom gently around you."
+    icon: POPPY
+    type: aura
+    particle: HEART
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.heart_bloom"
+
+  angry_storm:
+    enabled: true
+    display-name: "&#ed4245Angry Storm"
+    description: "Tiny angry clouds churn overhead."
+    icon: REDSTONE_TORCH
+    type: storm
+    particle: ANGRY_VILLAGER
+    amount: 1
+    spread: 0.01
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.angry_storm"
+
+  happy_swirl:
+    enabled: true
+    display-name: "&#57f287Happy Swirl"
+    description: "Cheerful villager particles spiral upward."
+    icon: SUNFLOWER
+    type: spiral
+    particle: HAPPY_VILLAGER
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.happy_swirl"
+
+  enchanted_aura:
+    enabled: true
+    display-name: "&#bde0feEnchanted Aura"
+    description: "Enchantment motes drift around your body."
+    icon: ENCHANTING_TABLE
+    type: aura
+    particle: ENCHANT
+    amount: 2
+    spread: 0.08
+    speed: 0.03
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.enchanted_aura"
+
+  smoke_shroud:
+    enabled: true
+    display-name: "&#adb5bdSmoke Shroud"
+    description: "A dusky smoke veil curls around you."
+    icon: CAMPFIRE
+    type: aura
+    particle: LARGE_SMOKE
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.smoke_shroud"
+
+  ember_fountain:
+    enabled: true
+    display-name: "&#ff9f1cEmber Fountain"
+    description: "Small flames fountain upward from your feet."
+    icon: FIRE_CHARGE
+    type: fountain
+    particle: SMALL_FLAME
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.ember_fountain"
+
+  electric_helix:
+    enabled: true
+    display-name: "&#48cae4Electric Helix"
+    description: "Electric sparks climb in a double helix."
+    icon: LIGHTNING_ROD
+    type: double-helix
+    particle: ELECTRIC_SPARK
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.electric_helix"
+
+  gust_ring:
+    enabled: true
+    display-name: "&#d8f3dcGust Ring"
+    description: "Wind gusts pulse outward in clean rings."
+    icon: FEATHER
+    type: nova
+    particle: GUST
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.gust_ring"
+
+  snow_globe:
+    enabled: true
+    display-name: "&#e0fbfcSnow Globe"
+    description: "A flurry swirls around your head and shoulders."
+    icon: POWDER_SNOW_BUCKET
+    type: storm
+    particle: SNOWFLAKE
+    amount: 1
+    spread: 0.04
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.snow_globe"
+
+  crimson_spores:
+    enabled: true
+    display-name: "&#ff5a5fCrimson Spores"
+    description: "Crimson spores spiral like nether pollen."
+    icon: CRIMSON_FUNGUS
+    type: spiral
+    particle: CRIMSON_SPORE
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.crimson_spores"
+
+  warped_spores:
+    enabled: true
+    display-name: "&#00f5d4Warped Spores"
+    description: "Warped spores climb around you in twin strands."
+    icon: WARPED_FUNGUS
+    type: double-helix
+    particle: WARPED_SPORE
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.warped_spores"
+
+  wax_sparkles:
+    enabled: true
+    display-name: "&#f9c74fWax Sparkles"
+    description: "Waxing sparkles rise in a honeyed fountain."
+    icon: HONEYCOMB
+    type: fountain
+    particle: WAX_ON
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.wax_sparkles"
+
+  trial_omen_orbit:
+    enabled: true
+    display-name: "&#7f4f24Trial Omen Orbit"
+    description: "Trial omen symbols orbit like a challenge marker."
+    icon: TRIPWIRE_HOOK
+    type: orbit
+    particle: TRIAL_OMEN
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.trial_omen_orbit"
+
+  raid_banner_storm:
+    enabled: true
+    display-name: "&#f72585Raid Banner Storm"
+    description: "Raid omen particles circle ominously overhead."
+    icon: WHITE_BANNER
+    type: storm
+    particle: RAID_OMEN
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.raid_banner_storm"
+
+  poof_cloud:
+    enabled: true
+    display-name: "&#f8f9faPoof Cloud"
+    description: "Soft poofs bounce around like cartoon smoke."
+    icon: WHITE_WOOL
+    type: aura
+    particle: POOF
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.poof_cloud"
+
+  squid_ink_shroud:
+    enabled: true
+    display-name: "&#343a40Squid Ink Shroud"
+    description: "Ink curls around you in shadowy wisps."
+    icon: INK_SAC
+    type: aura
+    particle: SQUID_INK
+    amount: 1
+    spread: 0.07
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.squid_ink_shroud"
+
+  glow_squid_orbit:
+    enabled: true
+    display-name: "&#90e0efGlow Squid Orbit"
+    description: "Glow squid ink orbits in luminous flecks."
+    icon: GLOW_INK_SAC
+    type: orbit
+    particle: GLOW_SQUID_INK
+    amount: 1
+    spread: 0.04
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.glow_squid_orbit"
+
+  white_smoke_cloud:
+    enabled: true
+    display-name: "&#f1f3f5White Smoke Cloud"
+    description: "A clean white smoke cloud rolls overhead."
+    icon: WHITE_CANDLE
+    type: storm
+    particle: WHITE_SMOKE
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.white_smoke_cloud"
+
+  firework_nova:
+    enabled: true
+    display-name: "&#ffd166Firework Nova"
+    description: "A celebratory firework ring bursts outward."
+    icon: FIREWORK_STAR
+    type: nova
+    particle: FIREWORK
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.firework_nova"
+
+  rose_helix:
+    enabled: true
+    display-name: "&#ff5fa2Rose Helix"
+    description: "Rose-pink dust wraps you in twin ribbons."
+    icon: PINK_DYE
+    type: double-helix
+    particle: DUST
+    dust-color: "ff5fa2"
+    dust-size: 1.0
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.rose_helix"
+
+  ocean_spiral:
+    enabled: true
+    display-name: "&#2b98fdOcean Spiral"
+    description: "Ocean-blue dust spirals upward like a tide."
+    icon: LAPIS_LAZULI
+    type: spiral
+    particle: DUST
+    dust-color: "2b98fd"
+    dust-size: 1.0
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.ocean_spiral"

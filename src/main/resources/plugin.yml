@@ -1,0 +1,51 @@
+name: CosmeticsPlus
+version: 0.1.0
+main: dev.cosmeticsplus.CosmeticsPlusPlugin
+api-version: '26.2'
+author: SQWARE / Conflict
+website: https://sqware.gg
+description: Configurable player cosmetics, particle trails, and visual effects for Paper servers.
+commands:
+  cosmetics:
+    description: Open and manage your cosmetics.
+    usage: /cosmetics [list|equip|preview|emote|random|clear|help]
+    aliases:
+      - cosmetic
+      - trails
+      - effects
+  cosmeticsplus:
+    description: Manage CosmeticsPlus.
+    usage: /cosmeticsplus [status|reload|save|grant|revoke|grantall|revokeall|set|clear|clearall|list]
+    aliases:
+      - cosmeticsadmin
+permissions:
+  cosmeticsplus.use:
+    description: Allows opening the cosmetics browser and equipping owned cosmetics.
+    default: true
+  cosmeticsplus.preview:
+    description: Allows previewing cosmetics.
+    default: true
+  cosmeticsplus.admin:
+    description: Allows all CosmeticsPlus administrative commands.
+    default: op
+    children:
+      cosmeticsplus.use: true
+      cosmeticsplus.preview: true
+  cosmeticsplus.cosmetic.spark_trail:
+    description: Allows the Spark Trail cosmetic.
+    default: true
+  cosmeticsplus.cosmetic.soul_halo:
+    description: Allows the Soul Halo cosmetic.
+    default: false
+  cosmeticsplus.cosmetic.ender_orbit:
+    description: Allows the Ender Orbit cosmetic.
+    default: false
+  cosmeticsplus.cosmetic.blossom_aura:
+    description: Allows the Blossom Aura cosmetic.
+    default: false
+  cosmeticsplus.cosmetic.phoenix_wings:
+    description: Allows the Phoenix Wings cosmetic.
+    default: false
+  cosmeticsplus.cosmetic.arcane_runes:
+    description: Allows the Arcane Runes cosmetic.
+    default: false

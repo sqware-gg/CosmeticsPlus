@@ -1,0 +1,340 @@
+# CosmeticsPlus - emotes and statuses
+# Emotes are temporary visual flourishes. Statuses are passive visual-only moods in their own slot.
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  emote_heart_pulse:
+    enabled: true
+    display-name: "&#ff7cabHeart Pulse"
+    description: "Send a quick pulse of hearts around you."
+    icon: POPPY
+    slot: emote
+    type: nova
+    particle: HEART
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_heart_pulse"
+
+  emote_magic_flourish:
+    enabled: true
+    display-name: "&#c879ffMagic Flourish"
+    description: "Draw a brief witchy glyph in front of you."
+    icon: AMETHYST_SHARD
+    slot: emote
+    type: glyph
+    particle: WITCH
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_magic_flourish"
+
+  emote_happy_cheer:
+    enabled: true
+    display-name: "&#8ff56fHappy Cheer"
+    description: "Cheer with a cheerful green spiral."
+    icon: SUNFLOWER
+    slot: emote
+    type: spiral
+    particle: HAPPY_VILLAGER
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: true
+    permission: "cosmeticsplus.cosmetic.emote_happy_cheer"
+
+  emote_angry_puff:
+    enabled: true
+    display-name: "&#ff5555Angry Puff"
+    description: "Pop an annoyed cloud over your head."
+    icon: REDSTONE_TORCH
+    slot: emote
+    type: storm
+    particle: ANGRY_VILLAGER
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_angry_puff"
+
+  emote_note_dance:
+    enabled: true
+    display-name: "&#9fd3ffNote Dance"
+    description: "Dance with musical notes on each shoulder."
+    icon: NOTE_BLOCK
+    slot: emote
+    type: shoulders
+    particle: NOTE
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_note_dance"
+
+  emote_wave_sparkle:
+    enabled: true
+    display-name: "&#6ee7ffWave Sparkle"
+    description: "Wave a loose cloud of electric sparkles."
+    icon: GLOWSTONE_DUST
+    slot: emote
+    type: butterflies
+    particle: ELECTRIC_SPARK
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_wave_sparkle"
+
+  emote_shy_blossom:
+    enabled: true
+    display-name: "&#ffb7d5Shy Blossom"
+    description: "A small happy blossom swirl rises around you."
+    icon: CHERRY_LEAVES
+    slot: emote
+    type: aura
+    particle: HAPPY_VILLAGER
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_shy_blossom"
+
+  emote_water_splash:
+    enabled: true
+    display-name: "&#6ddcffWater Splash"
+    description: "A playful splash fountain pops around you."
+    icon: WATER_BUCKET
+    slot: emote
+    type: fountain
+    particle: SPLASH
+    amount: 1
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_water_splash"
+
+  emote_smoke_bow:
+    enabled: true
+    display-name: "&#b6b6b6Smoke Bow"
+    description: "A soft smoky ring marks a dramatic bow."
+    icon: CAMPFIRE
+    slot: emote
+    type: runes
+    particle: CLOUD
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_smoke_bow"
+
+  emote_soul_salute:
+    enabled: true
+    display-name: "&#66ffe0Soul Salute"
+    description: "A short soul helix rises as a salute."
+    icon: SOUL_TORCH
+    slot: emote
+    type: double-helix
+    particle: SOUL
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_soul_salute"
+
+  emote_sculk_ping:
+    enabled: true
+    display-name: "&#40e0d0Sculk Ping"
+    description: "Ping the air with a tiny sculk glyph."
+    icon: ECHO_SHARD
+    slot: emote
+    type: glyph
+    particle: SCULK_SOUL
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_sculk_ping"
+
+  emote_fire_snap:
+    enabled: true
+    display-name: "&#ff8a3dFire Snap"
+    description: "Snap a quick burst of tiny flames."
+    icon: FLINT_AND_STEEL
+    slot: emote
+    type: nova
+    particle: SMALL_FLAME
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emote_fire_snap"
+
+  status_lucky_clover:
+    enabled: true
+    display-name: "&#6ee86eLucky Clover"
+    description: "A lucky green status halo follows you."
+    icon: FERN
+    slot: status
+    type: halo
+    particle: HAPPY_VILLAGER
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: true
+    permission: "cosmeticsplus.cosmetic.status_lucky_clover"
+
+  status_storm_cloud:
+    enabled: true
+    display-name: "&#9fb6c8Storm Cloud"
+    description: "A tiny cloudy mood hangs overhead."
+    icon: LIGHT_GRAY_DYE
+    slot: status
+    type: rain-cloud
+    particle: CLOUD
+    amount: 1
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_storm_cloud"
+
+  status_love_struck:
+    enabled: true
+    display-name: "&#ff7cabLove Struck"
+    description: "Hearts crown your current mood."
+    icon: PINK_DYE
+    slot: status
+    type: crown
+    particle: HEART
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_love_struck"
+
+  status_arcane_focus:
+    enabled: true
+    display-name: "&#b985ffArcane Focus"
+    description: "An enchanted focus glyph tracks your gaze."
+    icon: ENCHANTED_BOOK
+    slot: status
+    type: glyph
+    particle: ENCHANT
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_arcane_focus"
+
+  status_soulbound:
+    enabled: true
+    display-name: "&#66ffe0Soulbound"
+    description: "Soul motes orbit as a calm status marker."
+    icon: SOUL_LANTERN
+    slot: status
+    type: halo
+    particle: SOUL
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_soulbound"
+
+  status_inferno_mood:
+    enabled: true
+    display-name: "&#ff8a3dInferno Mood"
+    description: "Small flames form a restless crown."
+    icon: BLAZE_POWDER
+    slot: status
+    type: crown
+    particle: SMALL_FLAME
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_inferno_mood"
+
+  status_frosty_mood:
+    enabled: true
+    display-name: "&#c9f4ffFrosty Mood"
+    description: "Snowflakes drift around your status cloud."
+    icon: SNOWBALL
+    slot: status
+    type: storm
+    particle: SNOWFLAKE
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_frosty_mood"
+
+  status_music_mood:
+    enabled: true
+    display-name: "&#9fd3ffMusic Mood"
+    description: "Notes bounce at your shoulders."
+    icon: JUKEBOX
+    slot: status
+    type: shoulders
+    particle: NOTE
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_music_mood"
+
+  status_sculk_mood:
+    enabled: true
+    display-name: "&#40e0d0Sculk Mood"
+    description: "A quiet sculk signal orbits above you."
+    icon: SCULK
+    slot: status
+    type: halo
+    particle: SCULK_SOUL
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_sculk_mood"
+
+  status_void_mood:
+    enabled: true
+    display-name: "&#996dffVoid Mood"
+    description: "Reverse portal motes orbit your mood."
+    icon: ENDER_EYE
+    slot: status
+    type: orbit
+    particle: REVERSE_PORTAL
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_void_mood"
+
+  status_copper_mood:
+    enabled: true
+    display-name: "&#ff9f6eCopper Mood"
+    description: "Electric copper sparks spiral around you."
+    icon: COPPER_INGOT
+    slot: status
+    type: double-helix
+    particle: ELECTRIC_SPARK
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_copper_mood"
+
+  status_blossom_mood:
+    enabled: true
+    display-name: "&#ffb7d5Blossom Mood"
+    description: "Happy blossom motes flutter nearby."
+    icon: CHERRY_SAPLING
+    slot: status
+    type: butterflies
+    particle: HAPPY_VILLAGER
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.status_blossom_mood"

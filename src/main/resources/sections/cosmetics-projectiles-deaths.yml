@@ -1,0 +1,284 @@
+# CosmeticsPlus - projectile trails and death effects
+# These are visual-only event cosmetics. They do not give items, alter projectiles, drops, damage, or respawns.
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  projectile_ember_streak:
+    enabled: true
+    display-name: "&#ff8a3dEmber Streak"
+    description: "Small flames chase your launched projectiles."
+    icon: ARROW
+    slot: projectile
+    type: trail
+    particle: SMALL_FLAME
+    amount: 2
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: true
+    permission: "cosmeticsplus.cosmetic.projectile_ember_streak"
+
+  projectile_ender_trace:
+    enabled: true
+    display-name: "&#a970ffEnder Trace"
+    description: "A portal trace follows arrows, snowballs, and pearls."
+    icon: ENDER_PEARL
+    slot: projectile
+    type: trail
+    particle: REVERSE_PORTAL
+    amount: 2
+    spread: 0.06
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_ender_trace"
+
+  projectile_crit_spark:
+    enabled: true
+    display-name: "&#f8f8ffCrit Spark"
+    description: "Sharp critical sparks flicker from projectiles."
+    icon: SPECTRAL_ARROW
+    slot: projectile
+    type: trail
+    particle: CRIT
+    amount: 3
+    spread: 0.05
+    speed: 0.02
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_crit_spark"
+
+  projectile_bubble_stream:
+    enabled: true
+    display-name: "&#6ddcffBubble Stream"
+    description: "Playful bubbles trail through the air."
+    icon: SNOWBALL
+    slot: projectile
+    type: trail
+    particle: BUBBLE_POP
+    amount: 3
+    spread: 0.08
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_bubble_stream"
+
+  projectile_sculk_signal:
+    enabled: true
+    display-name: "&#40e0d0Sculk Signal"
+    description: "Sculk souls pulse behind each projectile."
+    icon: ECHO_SHARD
+    slot: projectile
+    type: trail
+    particle: SCULK_SOUL
+    amount: 2
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_sculk_signal"
+
+  projectile_firework_ribbon:
+    enabled: true
+    display-name: "&#ffdd57Firework Ribbon"
+    description: "Firework flecks snap behind every shot."
+    icon: FIREWORK_ROCKET
+    slot: projectile
+    type: trail
+    particle: FIREWORK
+    amount: 2
+    spread: 0.06
+    speed: 0.02
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_firework_ribbon"
+
+  projectile_snowflake_drift:
+    enabled: true
+    display-name: "&#bdefffSnowflake Drift"
+    description: "Cold flakes swirl behind projectiles."
+    icon: SNOWBALL
+    slot: projectile
+    type: trail
+    particle: SNOWFLAKE
+    amount: 2
+    spread: 0.07
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_snowflake_drift"
+
+  projectile_witch_curse:
+    enabled: true
+    display-name: "&#c879ffWitch Curse"
+    description: "A purple curse haze follows launched projectiles."
+    icon: SPLASH_POTION
+    slot: projectile
+    type: trail
+    particle: WITCH
+    amount: 2
+    spread: 0.05
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_witch_curse"
+
+  projectile_copper_arc:
+    enabled: true
+    display-name: "&#ff9f6eCopper Arc"
+    description: "Electric copper sparks jump behind shots."
+    icon: COPPER_INGOT
+    slot: projectile
+    type: trail
+    particle: ELECTRIC_SPARK
+    amount: 2
+    spread: 0.04
+    speed: 0.02
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_copper_arc"
+
+  projectile_soul_arrow:
+    enabled: true
+    display-name: "&#5ee6d1Soul Arrow"
+    description: "Soft soul motes stream from your projectiles."
+    icon: SOUL_TORCH
+    slot: projectile
+    type: trail
+    particle: SOUL
+    amount: 2
+    spread: 0.05
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.projectile_soul_arrow"
+
+  death_phoenix_burst:
+    enabled: true
+    display-name: "&#ff6b35Phoenix Burst"
+    description: "A brief fiery nova marks your defeat."
+    icon: FIRE_CHARGE
+    slot: death
+    type: nova
+    particle: FLAME
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_phoenix_burst"
+
+  death_soul_release:
+    enabled: true
+    display-name: "&#66ffe0Soul Release"
+    description: "A double helix of souls rises from your last location."
+    icon: SOUL_LANTERN
+    slot: death
+    type: double-helix
+    particle: SOUL
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_soul_release"
+
+  death_confetti:
+    enabled: true
+    display-name: "&#ffe066Confetti Exit"
+    description: "A lighthearted firework pop appears where you fell."
+    icon: FIREWORK_STAR
+    slot: death
+    type: nova
+    particle: FIREWORK
+    amount: 1
+    spread: 0.05
+    speed: 0.02
+    default-unlocked: true
+    permission: "cosmeticsplus.cosmetic.death_confetti"
+
+  death_snow_poof:
+    enabled: true
+    display-name: "&#c9f4ffSnow Poof"
+    description: "A cool snow cloud puffs at your death point."
+    icon: POWDER_SNOW_BUCKET
+    slot: death
+    type: storm
+    particle: SNOWFLAKE
+    amount: 1
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_snow_poof"
+
+  death_void_collapse:
+    enabled: true
+    display-name: "&#996dffVoid Collapse"
+    description: "A reverse portal ring folds into your final location."
+    icon: CRYING_OBSIDIAN
+    slot: death
+    type: nova
+    particle: REVERSE_PORTAL
+    amount: 1
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_void_collapse"
+
+  death_heart_sendoff:
+    enabled: true
+    display-name: "&#ff7cabHeart Sendoff"
+    description: "A soft ring of hearts says farewell."
+    icon: POPPY
+    slot: death
+    type: aura
+    particle: HEART
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_heart_sendoff"
+
+  death_sculk_echo:
+    enabled: true
+    display-name: "&#40e0d0Sculk Echo"
+    description: "An eerie sculk ring hums at your last position."
+    icon: SCULK_SENSOR
+    slot: death
+    type: glyph
+    particle: SCULK_SOUL
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_sculk_echo"
+
+  death_totem_spark:
+    enabled: true
+    display-name: "&#8ff56fTotem Spark"
+    description: "Totem sparks fountain from your defeat spot."
+    icon: TOTEM_OF_UNDYING
+    slot: death
+    type: fountain
+    particle: TOTEM_OF_UNDYING
+    amount: 1
+    spread: 0.03
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_totem_spark"
+
+  death_dragon_ash:
+    enabled: true
+    display-name: "&#777777Dragon Ash"
+    description: "Smoke and ash swirl after you fall."
+    icon: DRAGON_BREATH
+    slot: death
+    type: storm
+    particle: SMOKE
+    amount: 1
+    spread: 0.04
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_dragon_ash"
+
+  death_note_finale:
+    enabled: true
+    display-name: "&#9fd3ffNote Finale"
+    description: "A final ring of musical notes plays visually."
+    icon: NOTE_BLOCK
+    slot: death
+    type: nova
+    particle: NOTE
+    amount: 1
+    spread: 0.02
+    speed: 0.01
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.death_note_finale"

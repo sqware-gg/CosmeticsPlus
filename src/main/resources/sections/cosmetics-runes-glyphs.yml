@@ -1,0 +1,104 @@
+# CosmeticsPlus - rune and glyph cosmetics
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  arcane_runes:
+    enabled: true
+    display-name: "&#9b5de5Arcane Runes"
+    description: "A glowing rune circle pulses at your feet."
+    icon: AMETHYST_SHARD
+    type: runes
+    particle: DUST
+    dust-color: "9b5de5"
+    dust-size: 1.1
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.arcane_runes"
+
+  witch_hex:
+    enabled: true
+    display-name: "&#b5179eWitch Hex"
+    description: "A mischievous spell glyph floats before you."
+    icon: FERMENTED_SPIDER_EYE
+    type: glyph
+    particle: WITCH
+    amount: 1
+    spread: 0.01
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.witch_hex"
+
+  redstone_glyph:
+    enabled: true
+    display-name: "&#ff304fRedstone Glyph"
+    description: "A red sigil sparks in front of your hands."
+    icon: REDSTONE
+    type: glyph
+    particle: DUST
+    dust-color: "ff304f"
+    dust-size: 1.0
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.redstone_glyph"
+
+  emerald_glyph:
+    enabled: true
+    display-name: "&#57f287Emerald Glyph"
+    description: "A bright green merchant sigil spins forward."
+    icon: EMERALD
+    type: glyph
+    particle: DUST
+    dust-color: "57f287"
+    dust-size: 1.0
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.emerald_glyph"
+
+  diamond_glyph:
+    enabled: true
+    display-name: "&#55cdfcDiamond Glyph"
+    description: "A crisp blue-white glyph shimmers ahead."
+    icon: DIAMOND
+    type: glyph
+    particle: DUST
+    dust-color: "55cdfc"
+    dust-size: 1.0
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.diamond_glyph"
+
+  glow_runes:
+    enabled: true
+    display-name: "&#caf0f8Glow Runes"
+    description: "Glow ink traces a luminous circle at your feet."
+    icon: GLOW_INK_SAC
+    type: runes
+    particle: GLOW
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.glow_runes"
+
+  shadow_runes:
+    enabled: true
+    display-name: "&#5865f2Shadow Runes"
+    description: "Deep violet runes pulse beneath your feet."
+    icon: OBSIDIAN
+    type: runes
+    particle: DUST
+    dust-color: "5865f2"
+    dust-size: 1.0
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.shadow_runes"

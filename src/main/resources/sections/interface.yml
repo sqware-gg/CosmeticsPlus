@@ -1,0 +1,67 @@
+# CosmeticsPlus - GUI and messages
+# This file is merged into config.yml at runtime.
+# If the same path exists in config.yml, config.yml wins unless override-config-yml is enabled.
+
+gui:
+  title: "&#ff77ccCosmetics"
+  rows: 6
+  locked-material: GRAY_DYE
+  selected-material: LIME_DYE
+  controls:
+    previous: "&#ff77ccPrevious Page"
+    next: "&#ff77ccNext Page"
+    refresh: "&#ff77ccRefresh"
+    clear: "&#ED4245Clear Cosmetic"
+    random: "&#ffd166Random Cosmetic"
+  lore:
+    cosmetic:
+      - "&7{description}"
+      - ""
+      - "&7Slot: &f{slot}"
+      - "&7Type: &f{type}"
+      - "&7Status: {status}"
+      - ""
+      - "&#57F287Left-click to {action}."
+      - "&#2b98fdRight-click to preview."
+    locked:
+      - "&7{description}"
+      - ""
+      - "&7Slot: &f{slot}"
+      - "&#ED4245Locked"
+      - "&7Requires &f{permission}&7."
+    selected:
+      - "&#57F287Currently equipped."
+
+messages:
+  prefix: "&#ff77ccCosmeticsPlus &8> &7"
+  no-permission: "&#ED4245No permission."
+  players-only: "&#ED4245Only players can use that."
+  unknown-cosmetic: "&#ED4245Unknown cosmetic."
+  cancelled: "&#f5c542That cosmetic action was cancelled."
+  locked: "&#ED4245You have not unlocked that cosmetic."
+  not-equippable: "&#f5c542That cosmetic cannot be equipped."
+  not-emote: "&#f5c542That cosmetic is not an emote."
+  no-unlocked: "&#f5c542You do not have any unlocked cosmetics."
+  effects-disabled: "&#f5c542Cosmetic effects are currently disabled."
+  disabled-world: "&#f5c542Cosmetics are disabled in this world."
+  invalid-slot: "&#ED4245Unknown cosmetic slot &f{slot}&7."
+  equipped: "&7Equipped {cosmetic} &7in your &f{slot}&7 slot."
+  cleared: "&7Your active cosmetics were cleared."
+  cleared-slot: "&7Your &f{slot}&7 cosmetic was cleared."
+  already-clear: "&#f5c542You do not have an active cosmetic."
+  preview: "&7Previewing {cosmetic}&7."
+  emote: "&7Playing {cosmetic}&7."
+  list-header: "&fCosmetics &8(&7{count}&8)"
+  list-line: "&8- {status} {cosmetic} &8(&7{id}&8) &8| &7{slot}"
+  help: "&7Use &#ff77cc/cosmetics &7to browse, &#ff77cc/cosmetics equip <id>&7, &#ff77cc/cosmetics emote <id>&7, or &#ff77cc/cosmetics clear [slot]&7."
+  usage-admin: "&7Usage: &#ff77cc/cosmeticsplus <status|reload|save|grant|revoke|grantall|revokeall|set|clear|clearall|list>"
+  reloaded: "&#57F287CosmeticsPlus reloaded."
+  saved: "&#57F287Cosmetic data saved."
+  status: "&7Loaded &f{cosmetics}&7 cosmetics and &f{players}&7 player records."
+  granted: "&7Granted {cosmetic} &7to &f{player}&7."
+  revoked: "&7Revoked {cosmetic} &7from &f{player}&7."
+  granted-all: "&7Granted {cosmetic} &7to &f{players}&7 online players."
+  revoked-all: "&7Revoked {cosmetic} &7from &f{players}&7 online players."
+  set-other: "&7Set &f{player}&7 to {cosmetic}&7."
+  cleared-other: "&7Cleared active cosmetic for &f{player}&7."
+  cleared-all: "&7Cleared active cosmetics for &f{players}&7 online players."

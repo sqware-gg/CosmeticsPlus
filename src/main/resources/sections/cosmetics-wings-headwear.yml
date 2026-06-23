@@ -1,0 +1,213 @@
+# CosmeticsPlus - wings, crowns, halos, shoulders, and overhead cosmetics
+# This file is merged into config.yml at runtime.
+
+cosmetics:
+  soul_halo:
+    enabled: true
+    display-name: "&#72ddf7Soul Halo"
+    description: "A cool soul flame ring above your head."
+    icon: SOUL_LANTERN
+    type: halo
+    particle: SOUL_FIRE_FLAME
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.soul_halo"
+
+  phoenix_wings:
+    enabled: true
+    display-name: "&#ff7b00Phoenix Wings"
+    description: "Flame wings flare behind your shoulders."
+    icon: BLAZE_POWDER
+    type: wings
+    particle: FLAME
+    amount: 1
+    spread: 0.01
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.phoenix_wings"
+
+  lava_drip_crown:
+    enabled: true
+    display-name: "&#ff6b35Lava Drip Crown"
+    description: "A molten crown hangs above you."
+    icon: LAVA_BUCKET
+    type: crown
+    particle: DRIPPING_LAVA
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.lava_drip_crown"
+
+  honey_drizzle:
+    enabled: true
+    display-name: "&#f9c74fHoney Drizzle"
+    description: "Sweet golden drops fall from a tiny cloud."
+    icon: HONEY_BOTTLE
+    type: rain-cloud
+    particle: FALLING_HONEY
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.honey_drizzle"
+
+  spore_cloud:
+    enabled: true
+    display-name: "&#cdb4dbSpore Cloud"
+    description: "A soft spore blossom cloud follows overhead."
+    icon: SPORE_BLOSSOM
+    type: rain-cloud
+    particle: SPORE_BLOSSOM_AIR
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.spore_cloud"
+
+  sculk_whispers:
+    enabled: true
+    display-name: "&#00b4d8Sculk Whispers"
+    description: "Sculk souls hover over your shoulders."
+    icon: ECHO_SHARD
+    type: shoulders
+    particle: SCULK_SOUL
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.sculk_whispers"
+
+  royal_crown:
+    enabled: true
+    display-name: "&#ffd700Royal Crown"
+    description: "A golden crown glitters above your head."
+    icon: GOLDEN_HELMET
+    type: crown
+    particle: DUST
+    dust-color: "ffd700"
+    dust-size: 1.1
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.royal_crown"
+
+  note_jam:
+    enabled: true
+    display-name: "&#c77dffNote Jam"
+    description: "Musical notes bob on your shoulders."
+    icon: NOTE_BLOCK
+    type: shoulders
+    particle: NOTE
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.note_jam"
+
+  crit_edge:
+    enabled: true
+    display-name: "&#adb5bdCrit Edge"
+    description: "Sharp crit particles sketch blade-like wings."
+    icon: IRON_SWORD
+    type: wings
+    particle: CRIT
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.crit_edge"
+
+  white_ash_wings:
+    enabled: true
+    display-name: "&#f8f9faWhite Ash Wings"
+    description: "Soft ash draws pale wings behind you."
+    icon: FEATHER
+    type: wings
+    particle: WHITE_ASH
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.white_ash_wings"
+
+  ash_fall:
+    enabled: true
+    display-name: "&#8d99aeAsh Fall"
+    description: "Ash falls from a quiet overhead cloud."
+    icon: COAL
+    type: rain-cloud
+    particle: ASH
+    amount: 1
+    spread: 0.08
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.ash_fall"
+
+  end_rod_crown:
+    enabled: true
+    display-name: "&#f1faeeEnd Rod Crown"
+    description: "Bright end-rod points form a clean halo crown."
+    icon: END_ROD
+    type: crown
+    particle: END_ROD
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.end_rod_crown"
+
+  water_drops_rain:
+    enabled: true
+    display-name: "&#90e0efWater Drops Rain"
+    description: "Fresh water droplets fall from a mini cloud."
+    icon: WATER_BUCKET
+    type: rain-cloud
+    particle: FALLING_WATER
+    amount: 1
+    spread: 0.02
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.water_drops_rain"
+
+  ominous_smoke:
+    enabled: true
+    display-name: "&#6c757dOminous Smoke"
+    description: "Ominous smoke gathers like a cursed cloud."
+    icon: SKELETON_SKULL
+    type: rain-cloud
+    particle: OMINOUS_SPAWNING
+    amount: 1
+    spread: 0.03
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.ominous_smoke"
+
+  guardian_crown:
+    enabled: true
+    display-name: "&#4cc9f0Guardian Crown"
+    description: "A rare guardian burst crowns your head."
+    icon: PRISMARINE_SHARD
+    type: crown
+    particle: ELDER_GUARDIAN
+    amount: 1
+    spread: 0.0
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.guardian_crown"
+
+  copper_flame_wings:
+    enabled: true
+    display-name: "&#f4a261Copper Flame Wings"
+    description: "Copper fire outlines bright mechanical wings."
+    icon: COPPER_BLOCK
+    type: wings
+    particle: COPPER_FIRE_FLAME
+    amount: 1
+    spread: 0.01
+    speed: 0.0
+    default-unlocked: false
+    permission: "cosmeticsplus.cosmetic.copper_flame_wings"
